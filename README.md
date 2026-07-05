@@ -44,4 +44,3 @@ I'm a Full Stack Developer with 10+ years of experience building web and mobile 
      
       - - 💼 [LinkedIn](https://linkedin.com/in/balaji-r-609449289)
         - - 📧 balaji198932@gmail.com
-          - 
